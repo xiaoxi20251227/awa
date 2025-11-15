@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>🌈 邹韩依的阳光小天地</title>
+  <style>
+    /* 基础样式 */
+    body {
+      font-family: 'Comic Sans MS', cursive, '微软雅黑', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #fbc2eb, #a6c1ee);
+      background-size: 400% 400%;
+      animation: gradientShift 8s ease infinite;
+      color: #333;
+      min-height: 100vh;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 25px;
+      padding: 40px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #ff6b6b;
+      margin-bottom: 10px;
+      animation: bounce 2s infinite alternate;
+    }
+
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to { transform: translateY(-10px); }
+    }
+
+    .subtitle {
+      font-size: 1.3em;
+      color: #666;
+      margin-bottom: 30px;
+    }
+
+    .welcome-msg {
+      font-size: 1.4em;
+      color: #e63946;
+      margin: 20px 0;
+      font-weight: bold;
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.7; }
+    }
+
+    .section {
+      background: #fff;
+      margin: 25px 0;
+      padding: 25px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+      border: 2px solid #feca57;
+    }
+
+    .section h2 {
+      color: #ff9ff3;
+      font-size: 1.8em;
+    }
+
+    .photo-placeholder {
+      font-size: 1.1em;
+      color: #888;
+      margin: 15px 0;
+    }
+
+    .interactive-btn {
+      background: linear-gradient(45deg, #ff6b6b, #ffa500);
+      color: white;
+      border: none;
+      padding: 15px 25px;
+      font-size: 1.1em;
+      border-radius: 25px;
+      cursor: pointer;
+      margin: 10px;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .interactive-btn:hover {
+      transform: scale(1.1);
+      box-shadow: 0 5px 20px rgba(255, 107, 107, 0.4);
+    }
+
+    .message-box {
+      background: #fff9c4;
+      padding: 15px;
+      border-radius: 15px;
+      border: 1px dashed #f1c40f;
+      font-style: italic;
+      margin: 15px 0;
+    }
+
+    .love-text {
+      font-size: 1.3em;
+      color: #e74c3c;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>🌈 邹韩依的阳光小天地</h1>
+    <p class="subtitle">欢迎来到开朗可爱的韩依宝贝的小世界！✨</p>
+
+    <div class="welcome-msg">
+      🌟 欢迎你，邹韩依！你就像小太阳一样温暖大家！🌟
+    </div>
+
+    <!-- 🖼️ 照片展示区 -->
+    <div class="section">
+      <h2>📸 邹韩依的照片</h2>
+      <div class="photo-placeholder">
+        💡 想放照片？请将图片（如 hanyi.jpg）放在这个 HTML 文件同个文件夹，<br>
+        然后取消下面这行的注释，并改成你的图片名：
+        <!--<br><img src="hanyi.jpg" alt="邹韩依" width="200" style="border-radius: 15px; margin-top: 10px;">-->
+      </div>
+    </div>
+
+    <!-- 🎉 互动按钮 -->
+    <div class="section">
+      <h2>🎉 和韩依互动一下</h2>
+      <button class="interactive-btn" onclick="showHug()">🤗 点击送她一个拥抱！</button>
+      <button class="interactive-btn" onclick="showLove()">💖 点击告诉她你爱她！</button>
+      <div id="interactiveMsg" style="margin-top: 15px; font-size: 1.2em; color: #e74c3c; font-weight: bold;"></div>
+    </div>
+
+    <!-- 💬 家人的话 -->
+    <div class="section">
+      <h2>💬 家人的暖心话</h2>
+      <div class="message-box">
+        亲爱的韩依，<br><br>
+        你是一个开朗、乐观、充满活力的小女孩，总是带给大家欢笑和温暖。<br>
+        无论何时，我们都会在你身后，支持你、爱你！💕<br><br>
+        —— 爱你的家人 ❤️
+      </div>
+    </div>
+
+    <!-- 🌟 一些正能量 -->
+    <div class="love-text">
+      🌟 邹韩依，你笑起来的样子，就是世界上最美的风景！我们永远爱你！ 🌟
+    </div>
+  </div>
+
+  <script>
+    function showHug() {
+      document.getElementById('interactiveMsg').textContent = '🤗 韩依收到了一个大大的拥抱！她好开心！';
+    }
+    function showLove() {
+      document.getElementById('interactiveMsg').textContent = '💖 韩依，我们爱你到月亮那么远！';
+    }
+  </script>
+</body>
+</html>
